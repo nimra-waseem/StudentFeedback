@@ -1,0 +1,27 @@
+﻿@model IEnumerable<Feedback>
+
+<h2>All Feedbacks</h2>
+
+<table border="1" cellpadding="8">
+    <thead>
+        <tr>
+            <th>Student Name</th>
+            <th>Course</th>
+            <th>Comments</th>
+            <th>Ratings</th>
+            <th>Date Submitted</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>@item.StudentName</td>
+                <td>@item.Course</td>
+                <td>@item.Comments</td>
+                <td>@item.Ratings</td>
+                <td>@item.DateSubmitted</td>
+            </tr>
+        }
+    </tbody>
+</table>
